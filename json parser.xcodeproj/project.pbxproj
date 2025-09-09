@@ -20,6 +20,17 @@
 
 /* Begin PBXFileReference section */
 		5C0307632E677DEC003E38B1 /* json parser */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "json parser"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C8743852E6B538D00BF6B4C /* invalid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = invalid.json; sourceTree = "<group>"; };
+		5C8743862E6B538D00BF6B4C /* valid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = valid.json; sourceTree = "<group>"; };
+		5C8743882E6B538D00BF6B4C /* invalid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = invalid.json; sourceTree = "<group>"; };
+		5C8743892E6B538D00BF6B4C /* invalid2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = invalid2.json; sourceTree = "<group>"; };
+		5C87438A2E6B538D00BF6B4C /* valid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = valid.json; sourceTree = "<group>"; };
+		5C87438B2E6B538D00BF6B4C /* valid2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = valid2.json; sourceTree = "<group>"; };
+		5C87438D2E6B538D00BF6B4C /* invalid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = invalid.json; sourceTree = "<group>"; };
+		5C87438E2E6B538D00BF6B4C /* valid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = valid.json; sourceTree = "<group>"; };
+		5C8743902E6B538D00BF6B4C /* invalid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = invalid.json; sourceTree = "<group>"; };
+		5C8743912E6B538D00BF6B4C /* valid.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = valid.json; sourceTree = "<group>"; };
+		5C8743922E6B538D00BF6B4C /* valid2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = valid2.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -46,6 +57,7 @@
 			children = (
 				5C0307652E677DEC003E38B1 /* json parser */,
 				5C0307642E677DEC003E38B1 /* Products */,
+				5C8743942E6B538D00BF6B4C /* tests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -55,6 +67,56 @@
 				5C0307632E677DEC003E38B1 /* json parser */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5C8743872E6B538D00BF6B4C /* step1 */ = {
+			isa = PBXGroup;
+			children = (
+				5C8743852E6B538D00BF6B4C /* invalid.json */,
+				5C8743862E6B538D00BF6B4C /* valid.json */,
+			);
+			path = step1;
+			sourceTree = "<group>";
+		};
+		5C87438C2E6B538D00BF6B4C /* step2 */ = {
+			isa = PBXGroup;
+			children = (
+				5C8743882E6B538D00BF6B4C /* invalid.json */,
+				5C8743892E6B538D00BF6B4C /* invalid2.json */,
+				5C87438A2E6B538D00BF6B4C /* valid.json */,
+				5C87438B2E6B538D00BF6B4C /* valid2.json */,
+			);
+			path = step2;
+			sourceTree = "<group>";
+		};
+		5C87438F2E6B538D00BF6B4C /* step3 */ = {
+			isa = PBXGroup;
+			children = (
+				5C87438D2E6B538D00BF6B4C /* invalid.json */,
+				5C87438E2E6B538D00BF6B4C /* valid.json */,
+			);
+			path = step3;
+			sourceTree = "<group>";
+		};
+		5C8743932E6B538D00BF6B4C /* step4 */ = {
+			isa = PBXGroup;
+			children = (
+				5C8743902E6B538D00BF6B4C /* invalid.json */,
+				5C8743912E6B538D00BF6B4C /* valid.json */,
+				5C8743922E6B538D00BF6B4C /* valid2.json */,
+			);
+			path = step4;
+			sourceTree = "<group>";
+		};
+		5C8743942E6B538D00BF6B4C /* tests */ = {
+			isa = PBXGroup;
+			children = (
+				5C8743872E6B538D00BF6B4C /* step1 */,
+				5C87438C2E6B538D00BF6B4C /* step2 */,
+				5C87438F2E6B538D00BF6B4C /* step3 */,
+				5C8743932E6B538D00BF6B4C /* step4 */,
+			);
+			path = tests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
